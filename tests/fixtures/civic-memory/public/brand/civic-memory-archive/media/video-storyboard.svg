@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+  <rect width="1200" height="520" fill="#101820"/>
+  <text x="70" y="80" fill="#F4F6F4" font-family="Arial" font-size="42" font-weight="800">Motion storyboard</text>
+  <rect x="70" y="140" width="220" height="180" rx="24" fill="#F4F6F4"/><text x="94" y="250" fill="#14202A" font-family="Arial" font-size="26">archive</text><rect x="340" y="140" width="220" height="180" rx="24" fill="#F4F6F4"/><text x="364" y="250" fill="#14202A" font-family="Arial" font-size="26">civic</text><rect x="610" y="140" width="220" height="180" rx="24" fill="#F4F6F4"/><text x="634" y="250" fill="#14202A" font-family="Arial" font-size="26">family</text><rect x="880" y="140" width="220" height="180" rx="24" fill="#F4F6F4"/><text x="904" y="250" fill="#14202A" font-family="Arial" font-size="26">for</text>
+  <path d="M120 390H1080" stroke="#C78F2E" stroke-width="12" stroke-linecap="round"/>
+</svg>

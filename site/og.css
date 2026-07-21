@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body { background: #151412; color: #fffaf1; font-family: "Segoe UI", Arial, sans-serif; }
+.og-card { width: 1200px; height: 630px; position: relative; overflow: hidden; background: #151412; }
+.og-card::after { content: ""; position: absolute; inset: 0; border: 1px solid rgba(255,255,255,0.16); pointer-events: none; }
+.og-card > img { position: absolute; width: 1200px; height: 675px; right: -120px; top: -22px; object-fit: cover; }
+.og-copy { position: absolute; inset: 0 auto 0 0; width: 515px; padding: 58px 54px; background: #151412; display: flex; flex-direction: column; align-items: flex-start; }
+.og-copy::after { content: ""; position: absolute; top: 0; right: -110px; width: 110px; height: 100%; background: linear-gradient(90deg, #151412 0%, rgba(21,20,18,0) 100%); }
+.og-mark { width: 58px; height: 58px; border: 2px solid #fffaf1; position: relative; display: grid; place-items: center; margin-bottom: 30px; }
+.og-mark::before, .og-mark::after { content: ""; position: absolute; border: 2px solid #fffaf1; border-radius: 50%; }
+.og-mark::before { width: 42px; height: 20px; transform: rotate(-22deg); }
+.og-mark::after { width: 20px; height: 42px; transform: rotate(60deg); border-color: #e84a5f; }
+.og-mark span { width: 8px; height: 8px; background: #f3b93f; border-radius: 50%; z-index: 1; }
+.og-copy > p { margin: 0 0 12px; color: #63b3a5; font-size: 17px; font-weight: 700; }
+.og-copy h1 { margin: 0; font-family: Georgia, serif; font-size: 78px; line-height: 0.95; font-weight: 600; }
+.og-copy blockquote { margin: 28px 0 auto; max-width: 380px; font-family: Georgia, serif; font-size: 24px; line-height: 1.28; }
+.og-meta { width: 100%; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.22); display: flex; justify-content: space-between; gap: 18px; color: #d7cbb9; font-size: 11px; font-weight: 700; text-transform: uppercase; }

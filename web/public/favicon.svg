@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Auntie AI mark</title>
+  <desc id="desc">Abstract orbiting nodes mark generated from the target site's context by Auntie AI.</desc>
+  <rect width="512" height="512" rx="112" fill="#151210"/>
+  <circle cx="256" cy="256" r="156" fill="#F7F2EA" opacity="0.96"/>
+  <path d="M164 256a92 92 0 1 1 184 0 92 92 0 0 1-184 0Zm46 0a46 46 0 1 0 92 0 46 46 0 0 0-92 0Z" fill="#B43B2A"/>
+  <path d="M116 252c92-74 186-94 282-60 8 3 12 12 9 20s-12 12-20 9c-84-30-166-12-250 56-7 5-17 4-22-3s-4-16 1-22Z" fill="#245C73" opacity="0.88"/>
+  <path d="M180 188h152v30H180zM180 236h102v30H180z" fill="#151210" opacity="0.9"/>
+</svg>

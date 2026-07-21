@@ -1,0 +1,267 @@
+{
+  "tool": "Auntie AI",
+  "brand": "Civic Memory Archive",
+  "generated_at": "2026-07-21T04:22:58",
+  "design_dna": {
+    "archetype": "editorial product system",
+    "layout_grammar": "poster-like stacked sections",
+    "media_language": "symbolic generated assets",
+    "motion_language": "static-first with purposeful accents",
+    "texture": "soft halftone",
+    "mark_logic": "signal path",
+    "ui_density": "medium"
+  },
+  "illustration_plan": {
+    "premise": "An original editorial product system illustration system for a general website site.",
+    "style_selection": {
+      "mode": "auto",
+      "requested": "auto",
+      "style_mode": "editorial-vector",
+      "style_label": "Editorial vector",
+      "rationale": "Auto-selected `editorial-vector` from site intent (general website), audience signals (member/community), media needs (none), and content terms (archive, civic, family, for, histories, html, maps, memory, meta, name).",
+      "evidence": {
+        "inferred_intents": [
+          "general website"
+        ],
+        "audience_signals": [
+          "member/community"
+        ],
+        "media_needs": [],
+        "top_terms": [
+          "archive",
+          "civic",
+          "family",
+          "for",
+          "histories",
+          "html",
+          "maps",
+          "memory",
+          "meta",
+          "name"
+        ]
+      }
+    },
+    "style_mode": "editorial-vector",
+    "style_label": "Editorial vector",
+    "style_prompt": "crisp editorial vector illustration, bold original shapes, refined composition, no generic SaaS blobs",
+    "local_renderer": "vector",
+    "subject_matter": [
+      "archive",
+      "civic",
+      "family",
+      "for",
+      "histories",
+      "html",
+      "maps",
+      "memory"
+    ],
+    "composition_grammar": "poster-like stacked sections",
+    "shape_language": "signal path translated into layered geometric scenes",
+    "line_language": "confident thin-to-medium lines with selective filled masses",
+    "texture_treatment": "soft halftone",
+    "palette_rules": "Use brand base, surface, accent, accent-alt, muted, and one tonal tint only.",
+    "people_rules": "Include people only when the site context supports it; represent them with dignity and specificity, never as decorative diversity filler.",
+    "accessibility_constraints": "No important text baked into raster images; maintain contrast and provide alt text.",
+    "do_not_use": [
+      "generic SaaS blob people",
+      "random floating shapes without metaphor",
+      "copied famous artist styles",
+      "trademarked characters or brand marks",
+      "unreadable AI-generated text",
+      "one-off illustration styles that drift between sections"
+    ],
+    "shots": [
+      {
+        "id": "hero-illustration",
+        "output": "public/brand/civic-memory-archive/illustrations/hero-illustration.svg",
+        "job": "First-viewport brand world and visual hook.",
+        "composition": "large editorial image with one unmistakable subject, asymmetric negative space, and brand mark logic embedded in the scene"
+      },
+      {
+        "id": "spot-illustration-01",
+        "output": "public/brand/civic-memory-archive/illustrations/spot-illustration-01.svg",
+        "job": "Feature or proof-point illustration.",
+        "composition": "compact spot image with strong silhouette and one product/context detail"
+      },
+      {
+        "id": "process-illustration",
+        "output": "public/brand/civic-memory-archive/illustrations/process-illustration.svg",
+        "job": "Explains process, system, or transformation.",
+        "composition": "beautiful system/process image with layered path, nodes, and before/after tension"
+      },
+      {
+        "id": "empty-state-illustration",
+        "output": "public/brand/civic-memory-archive/illustrations/empty-state-illustration.svg",
+        "job": "Empty, loading, or error state with brand warmth.",
+        "composition": "small quiet scene that reassures without becoming cute filler"
+      },
+      {
+        "id": "social-illustration",
+        "output": "public/brand/civic-memory-archive/illustrations/social-illustration.svg",
+        "job": "Editorial/social visual for previews and launch content.",
+        "composition": "poster-like editorial crop with high contrast and social preview readability"
+      }
+    ],
+    "editorial_quality_rules": [
+      "one strong visual idea per image",
+      "foreground/midground/background depth",
+      "intentional crop, not centered default composition",
+      "brand palette plus one controlled tonal tint",
+      "no unreadable text baked into the image",
+      "subject matter must come from site context terms",
+      "each image must feel related but not cloned"
+    ]
+  },
+  "media_plan": {
+    "depth": "light",
+    "animation": {
+      "level": "micro-interactions and tasteful reveal classes",
+      "css_classes": [
+        "auntie-kit-reveal",
+        "auntie-kit-float",
+        "auntie-kit-media-stage"
+      ],
+      "reduced_motion": "All generated motion must have a static equivalent."
+    },
+    "video": {
+      "enabled": false,
+      "tooling": "HyperFrames or Remotion when available; otherwise storyboard and poster assets.",
+      "outputs": [
+        "public/brand/civic-memory-archive/media/video-poster.svg",
+        "public/brand/civic-memory-archive/media/video-storyboard.svg",
+        "docs/brand/auntie-ai/prompts/video-concept.prompt.md"
+      ]
+    },
+    "three_d": {
+      "enabled": false,
+      "tooling": "Three.js/React Three Fiber or GLB pipeline when project supports it.",
+      "outputs": [
+        "public/brand/civic-memory-archive/media/3d-scene-spec.json",
+        "public/brand/civic-memory-archive/media/3d-poster.svg",
+        "src/components/auntie-kit/BrandMediaStage.tsx"
+      ]
+    },
+    "two_d": {
+      "enabled": false,
+      "tooling": "SVG spritesheet/style guide locally; sprite pipeline for runtime sheets when needed.",
+      "outputs": [
+        "public/brand/civic-memory-archive/media/sprite-style-guide.svg",
+        "public/brand/civic-memory-archive/media/spritesheet-contact.svg",
+        "docs/brand/auntie-ai/prompts/two-d-animation.prompt.md"
+      ]
+    },
+    "audio": {
+      "enabled": false,
+      "tooling": "Local WAV stinger plus prompt/spec for richer music/SFX provider.",
+      "outputs": [
+        "public/brand/civic-memory-archive/media/brand-stinger.wav",
+        "public/brand/civic-memory-archive/media/sfx-manifest.json",
+        "docs/brand/auntie-ai/prompts/audio-sfx.prompt.md"
+      ]
+    },
+    "style_carryover": {
+      "style_mode": "editorial-vector",
+      "style_prompt": "crisp editorial vector illustration, bold original shapes, refined composition, no generic SaaS blobs",
+      "motion_language": "static-first with purposeful accents"
+    }
+  },
+  "assets": [
+    {
+      "id": "favicon-ico",
+      "name": "favicon.ico",
+      "type": "favicon",
+      "required": true,
+      "output": "public/favicon.ico",
+      "reason": "browser tab and legacy favicon support"
+    },
+    {
+      "id": "favicon-svg",
+      "name": "favicon.svg",
+      "type": "favicon",
+      "required": true,
+      "output": "public/favicon.svg",
+      "reason": "modern scalable browser icon"
+    },
+    {
+      "id": "apple-touch-icon",
+      "name": "apple-touch-icon.png",
+      "type": "app-icon",
+      "required": true,
+      "output": "public/apple-touch-icon.png",
+      "reason": "iOS home screen icon"
+    },
+    {
+      "id": "web-app-icon-192",
+      "name": "icon-192.png",
+      "type": "app-icon",
+      "required": true,
+      "output": "public/brand/civic-memory-archive/icon-192.png",
+      "reason": "PWA/web manifest icon"
+    },
+    {
+      "id": "web-app-icon-512",
+      "name": "icon-512.png",
+      "type": "app-icon",
+      "required": true,
+      "output": "public/brand/civic-memory-archive/icon-512.png",
+      "reason": "PWA/web manifest icon"
+    },
+    {
+      "id": "logo-mark",
+      "name": "logo-mark.svg",
+      "type": "logo",
+      "required": true,
+      "output": "public/brand/civic-memory-archive/logo-mark.svg",
+      "reason": "site mark and reusable UI identity"
+    },
+    {
+      "id": "wordmark",
+      "name": "wordmark.svg",
+      "type": "logo",
+      "required": true,
+      "output": "public/brand/civic-memory-archive/wordmark.svg",
+      "reason": "header/footer brand lockup"
+    },
+    {
+      "id": "og-image",
+      "name": "og-image.png",
+      "type": "social",
+      "required": true,
+      "output": "public/brand/civic-memory-archive/og-image.png",
+      "reason": "Open Graph/social preview"
+    },
+    {
+      "id": "social-card-svg",
+      "name": "social-card.svg",
+      "type": "social",
+      "required": false,
+      "output": "public/brand/civic-memory-archive/social-card.svg",
+      "reason": "editable social-card source"
+    },
+    {
+      "id": "hero-visual",
+      "name": "hero-visual.svg",
+      "type": "hero",
+      "required": true,
+      "output": "public/brand/civic-memory-archive/hero-visual.svg",
+      "reason": "first viewport brand signal"
+    },
+    {
+      "id": "pattern",
+      "name": "pattern.svg",
+      "type": "texture",
+      "required": true,
+      "output": "public/brand/civic-memory-archive/pattern.svg",
+      "reason": "section and panel texture"
+    },
+    {
+      "id": "empty-state",
+      "name": "empty-state.svg",
+      "type": "ui-illustration",
+      "required": false,
+      "output": "public/brand/civic-memory-archive/empty-state.svg",
+      "reason": "consistent UI empty/error state illustration"
+    }
+  ],
+  "usage": "Assets are generated baseline implementations from project context. Replace or refine after the asset director approves final production media."
+}
