@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:06,900
+Most AI brand tools start by asking what style you want.
+
+2
+00:00:06,900 --> 00:00:13,800
+Auntie AI starts by reading what you are actually building: the content, code, product, audience, assets, and constraints.
+
+3
+00:00:13,800 --> 00:00:22,900
+In Codex, I can simply say: Auntie AI, read this project, run the full design office, create every asset this website needs,
+
+4
+00:00:22,900 --> 00:00:29,460
+implement the accepted system, and verify it. I do not have to provide the brand name.
+
+5
+00:00:29,460 --> 00:00:35,520
+The office infers the target brand from project evidence, not from Auntie AI's own identity.
+
+6
+00:00:35,520 --> 00:00:42,980
+A watermelon business becomes sunlit, sensory, and retail-ready. A civic archive becomes sourced, human, and editorial.
+
+7
+00:00:42,980 --> 00:00:47,100
+The project keeps its own name and visual world.
+
+8
+00:00:47,100 --> 00:00:57,500
+Instead of one opaque generation, nine bounded specialists contribute: context, strategy, creative, image and illustration,
+
+9
+00:00:57,500 --> 00:01:04,940
+UX, UI systems, motion and spatial media, taste, and implementation.
+
+10
+00:01:04,940 --> 00:01:10,520
+Read-only critiques can happen in parallel, but the integrator owns merge gates.
+
+11
+00:01:10,520 --> 00:01:14,740
+The taste reviewer sends generic work back for one focused revision.
+
+12
+00:01:14,740 --> 00:01:23,640
+Auntie builds the whole website asset tree: .ico and SVG favicons, app icons, open graph, logo lockups,
+
+13
+00:01:23,640 --> 00:01:34,920
+responsive hero media, social systems, alt text, motion, video, audio, 2D, and 3D when the site actually benefits.
+
+14
+00:01:34,920 --> 00:01:43,540
+The developer fixture asks for real UI captures, a system diagram, a terminal demo, and conditional spatial assets.
+
+15
+00:01:43,540 --> 00:01:50,420
+The browser studio is account-free and runs locally. The installable Codex skill is the production path.
+
+16
+00:01:50,420 --> 00:02:00,510
+In this test, GPT-5.6 and Codex inferred Civic Memory Archive at ninety-eight percent confidence without a brand override,
+
+17
+00:02:00,510 --> 00:02:06,940
+generated the complete office packet and media scaffold, patched CSS, and created a backup.
+
+18
+00:02:06,940 --> 00:02:15,890
+For Build Week, Codex and GPT-5.6 helped scope, code, critique, test, document, and package the project.
+
+19
+00:02:15,890 --> 00:02:27,380
+The May baseline was preserved in Git; the interactive studio, evidence model, contrast fixtures, exports, responsive QA, and release system are the new work.
+
+20
+00:02:27,380 --> 00:02:36,740
+Auntie AI gives Codex an illustrator, editor, brand eye, designer, and implementation team, while keeping the human in charge of taste.
+
+21
+00:02:36,740 --> 00:02:42,873
+Paste the project. Run the office. Leave with a brand that belongs to the work.

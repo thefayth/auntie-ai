@@ -6,6 +6,10 @@ node_modules/
 .dev.vars
 dist/
 coverage/
+.tools/
+submission/*.mp4
+submission/*-narration.mp3
+submission/video-qc/contact-sheet.png
 __pycache__/
 *.py[cod]
 *.log
