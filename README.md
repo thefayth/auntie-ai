@@ -4,7 +4,7 @@
 
 Auntie AI reads the website project in front of it, infers that project's identity, convenes a bounded design office, and produces an implementation-ready brand system. It does not apply the Auntie AI look to client work. The target project keeps its own name, audience, visual world, and source files.
 
-[Live browser studio](https://auntie-ai-brand-office.indigo-iris-5804.chatgpt.site/) | [GitHub Pages fallback](https://thefayth.github.io/auntie-ai/) | [Demo film](https://youtu.be/H8qelGEUJ5Y) | [Build Week notes](./BUILD_WEEK.md) | [Submission packet](./submission/DEVPOST.md)
+[Live browser studio](https://auntie-ai-brand-office.indigo-iris-5804.chatgpt.site/) | [GitHub Pages fallback](https://thefayth.github.io/auntie-ai/) | [Demo film](https://youtu.be/H8qelGEUJ5Y) | [Release assets](https://github.com/thefayth/auntie-ai/releases/tag/build-week-2026) | [Build Week notes](./BUILD_WEEK.md) | [Submission packet](./submission/DEVPOST.md)
 
 ![Auntie AI commerce direction](./submission/screenshots/01-food-studio.png)
 

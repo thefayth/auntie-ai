@@ -53,6 +53,7 @@ The next release will connect optional image, 3D, video, and audio generation pr
 - GitHub Pages fallback: https://thefayth.github.io/auntie-ai/
 - Source: https://github.com/thefayth/auntie-ai
 - Demo video: https://youtu.be/H8qelGEUJ5Y
+- Release assets: https://github.com/thefayth/auntie-ai/releases/tag/build-week-2026
 - Editable Canva thumbnail: https://www.canva.com/d/ZRjei6AJJFEG_xI
 - Codex feedback session: `019e44b0-7324-7470-be16-6ccfd864a0db` (final manual action: submit `/feedback` in Codex)
 

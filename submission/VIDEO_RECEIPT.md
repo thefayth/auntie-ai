@@ -1,6 +1,7 @@
 # Auntie AI submission film receipt
 
 - Public video: https://youtu.be/H8qelGEUJ5Y
+- Release mirror: https://github.com/thefayth/auntie-ai/releases/tag/build-week-2026
 - Title: Auntie AI: A Context-Built Brand Office for Codex | OpenAI Build Week 2026
 - Published: July 21, 2026
 - Runtime: 2:42.87
