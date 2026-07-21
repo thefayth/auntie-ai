@@ -3,154 +3,77 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Auntie AI is a Codex skill that turns a website project into a complete target-brand system, asset plan, and design-office implementation workflow."
-    />
-    <title>Auntie AI</title>
-    <link rel="icon" href="/favicon.ico?v=auntie-ai-20260520-2" sizes="any" />
-    <link rel="icon" href="/favicon.svg?v=auntie-ai-20260520-2" type="image/svg+xml" />
+    <meta name="description" content="Auntie AI is a context-built brand office for Codex. Paste a project brief and leave with strategy, art direction, a complete website asset tree, and an implementation packet." />
+    <meta property="og:title" content="Auntie AI | Context-built brand office" />
+    <meta property="og:description" content="Paste the project. Run the office. Leave with a unique, implementation-ready brand system." />
+    <meta property="og:image" content="./public/og.png" />
+    <title>Auntie AI | Context-built brand office</title>
+    <link rel="icon" href="./favicon.ico?v=auntie-ai-build-week-20260721" sizes="any" />
+    <link rel="icon" href="./favicon.svg?v=auntie-ai-build-week-20260721" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./public/apple-touch-icon.png" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header class="site-header" aria-label="Primary">
-      <a class="brand-lockup" href="#top" aria-label="Auntie AI home">
-        <img src="./assets/auntie-mark.svg" alt="" width="36" height="36" />
-        <span>Auntie AI</span>
-      </a>
-      <nav aria-label="Page sections">
-        <a href="#office">Office</a>
-        <a href="#outputs">Outputs</a>
-        <a href="#command">Command</a>
-      </nav>
-    </header>
-
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-visual" aria-hidden="true">
-          <img src="./assets/studio-preview.svg" alt="" />
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand-lockup" href="#top" aria-label="Auntie AI home">
+          <span class="auntie-mark" aria-hidden="true"><span></span></span>
+          <span><strong>Auntie AI</strong><small>Context-built brand office</small></span>
+        </a>
+        <div class="topbar-actions">
+          <span class="build-badge"><span></span> Build Week release</span>
+          <a class="icon-button" href="https://github.com/thefayth/auntie-ai" target="_blank" rel="noreferrer" aria-label="Open Auntie AI on GitHub" title="Open GitHub repository"><i data-lucide="github"></i></a>
         </div>
-        <div class="hero-copy">
-          <p class="launch-note">Local preview. Public launch held.</p>
-          <h1 id="hero-title">Auntie AI</h1>
-          <p>
-            A universal Codex brand-kit office that reads a website project,
-            finds the target brand, creates that brand's own asset system, and
-            helps implement the UI with critique passes before production.
-          </p>
-          <div class="hero-actions" aria-label="Primary actions">
-            <a class="button primary" href="#command">Try the command deck</a>
-            <a class="button secondary" href="#outputs">See the asset tree</a>
+      </header>
+
+      <div class="workbench" id="top">
+        <aside class="brief-panel">
+          <div class="panel-heading">
+            <div><p class="eyebrow">Project intake</p><h1>What are we branding?</h1></div>
+            <span class="run-number" id="run-number">RUN 01</span>
           </div>
-        </div>
-      </section>
-
-      <section class="ticker" aria-label="Core promise">
-        <div>
-          <span>target brand spine</span>
-          <span>asset manifest</span>
-          <span>favicon and icons</span>
-          <span>hero imagery</span>
-          <span>style bible</span>
-          <span>UI tokens</span>
-          <span>motion plan</span>
-          <span>QA receipts</span>
-        </div>
-      </section>
-
-      <section class="office-section" id="office" aria-labelledby="office-title">
-        <div class="section-heading">
-          <p>Studio model</p>
-          <h2 id="office-title">One request becomes a full design office.</h2>
-        </div>
-        <div class="office-grid">
-          <article class="role-card">
-            <span>01</span>
-            <h3>Strategy Director</h3>
-            <p>Finds audience, promise, category, trust level, voice, and what the site must avoid.</p>
-          </article>
-          <article class="role-card">
-            <span>02</span>
-            <h3>Brand Eye</h3>
-            <p>Checks taste, ownability, visual tension, logo direction, and whether the idea feels too generic.</p>
-          </article>
-          <article class="role-card">
-            <span>03</span>
-            <h3>Asset Director</h3>
-            <p>Plans illustration, image, icon, 2D, 3D, video, audio, and prompt packs from one visual world.</p>
-          </article>
-          <article class="role-card">
-            <span>04</span>
-            <h3>UI Systems</h3>
-            <p>Turns the brand into CSS variables, component rules, layout rhythm, and responsive behavior.</p>
-          </article>
-          <article class="role-card">
-            <span>05</span>
-            <h3>UX Editor</h3>
-            <p>Tests clarity, cognitive load, conversion, empty states, forms, accessibility, and privacy cues.</p>
-          </article>
-          <article class="role-card">
-            <span>06</span>
-            <h3>QA And Taste</h3>
-            <p>Runs a second visual pass after implementation so the final site does not slide back into template energy.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="output-section" id="outputs" aria-labelledby="outputs-title">
-        <div class="section-heading">
-          <p>What appears after a run</p>
-          <h2 id="outputs-title">A brand kit, a target asset tree, and implementation receipts.</h2>
-        </div>
-        <div class="output-layout">
-          <div class="file-tree" aria-label="Generated file tree">
-            <p>docs/brand/auntie-ai</p>
-            <ol>
-              <li>BRAND_SYSTEM.md</li>
-              <li>ILLUSTRATION_SYSTEM.md</li>
-              <li>IMPLEMENTATION_MAP.md</li>
-              <li>CONTRIBUTION_BOARD.md</li>
-              <li>INTEGRATION_PLAN.md</li>
-              <li>prompts/asset-suite.prompt.md</li>
-              <li>workers/strategy-director/notes.md</li>
-              <li>receipts/verification.md</li>
-            </ol>
+          <div class="fixture-control" aria-label="Example projects">
+            <button class="active" type="button" data-fixture="0">Watermelon juice</button>
+            <button type="button" data-fixture="1">Civic archive</button>
+            <button type="button" data-fixture="2">Developer platform</button>
           </div>
-          <div class="asset-matrix" aria-label="Generated asset coverage">
-            <div><strong>Universal</strong><span>favicon.ico, favicon.svg, app icons, OG image, wordmark, logo mark</span></div>
-            <div><strong>Editorial</strong><span>hero visual, section art, social covers, empty states, illustration suite</span></div>
-            <div><strong>Media</strong><span>motion tokens, video storyboard, posters, audio cue manifest, reduced-motion notes</span></div>
-            <div><strong>Spatial</strong><span>3D scene spec, model placeholders, WebGL fit notes, optimization checklist</span></div>
+          <label class="field"><span>Project or product</span><input id="project-title" /></label>
+          <label class="field field--grow"><span>Website content and intent</span><textarea id="project-content"></textarea></label>
+          <label class="field"><span>Audience</span><textarea class="textarea-small" id="project-audience"></textarea></label>
+          <label class="field"><span>Constraints</span><textarea class="textarea-small" id="project-constraints"></textarea></label>
+          <button class="run-button" id="run-office" type="button">
+            <i data-lucide="sparkles"></i><span>Brand it, Auntie AI</span><i data-lucide="arrow-right"></i>
+          </button>
+          <div class="run-track" aria-label="Office run progress">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
           </div>
-        </div>
-      </section>
+          <p class="privacy-note">Runs in this browser. No account, API key, or uploaded client data.</p>
+        </aside>
 
-      <section class="command-section" id="command" aria-labelledby="command-title">
-        <div class="section-heading">
-          <p>Command surface</p>
-          <h2 id="command-title">Snap your fingers. Auntie reads the brand.</h2>
-        </div>
-        <div class="command-workbench">
-          <div class="command-tabs" role="tablist" aria-label="Command examples">
-            <button class="active" type="button" data-command="audit">Audit</button>
-            <button type="button" data-command="implement">Implement</button>
-            <button type="button" data-command="cinematic">Cinematic</button>
-            <button type="button" data-command="office">Subagents</button>
-          </div>
-          <pre id="command-output" aria-live="polite"><code>auntie ai
-infer the target brand and create the brand kit first</code></pre>
-          <p id="command-note">
-            First pass reads title, manifest, package metadata, headings, README, routes, and assets before touching production UI.
-          </p>
-        </div>
-      </section>
+        <section class="output-panel">
+          <nav class="tabs" aria-label="Brand kit sections">
+            <button class="active" type="button" data-tab="studio"><i data-lucide="eye"></i><span>Studio</span></button>
+            <button type="button" data-tab="brand"><i data-lucide="sparkles"></i><span>Brand</span></button>
+            <button type="button" data-tab="office"><i data-lucide="users-round"></i><span>Office</span></button>
+            <button type="button" data-tab="assets"><i data-lucide="layers-3"></i><span>Assets</span></button>
+            <button type="button" data-tab="proof"><i data-lucide="code-2"></i><span>Proof</span></button>
+            <div class="tab-downloads">
+              <button class="icon-button" id="download-json" type="button" title="Download JSON kit" aria-label="Download JSON kit"><i data-lucide="file-json"></i></button>
+              <button class="icon-button" id="download-markdown" type="button" title="Download Markdown brief" aria-label="Download Markdown brief"><i data-lucide="file-text"></i></button>
+              <a class="icon-button" href="https://github.com/thefayth/auntie-ai#install" target="_blank" rel="noreferrer" aria-label="View install instructions" title="View install instructions"><i data-lucide="external-link"></i></a>
+            </div>
+          </nav>
+          <div class="output-scroll"><div class="view-stack" id="output-content" aria-live="polite"></div></div>
+        </section>
+      </div>
+
+      <footer class="footer">
+        <span>Auntie AI reads the project. The project keeps its own name.</span>
+        <span><i data-lucide="play"></i> OpenAI Build Week 2026 · Developer Tools</span>
+        <span><i data-lucide="download"></i> Exportable by design</span>
+      </footer>
     </main>
-
-    <footer class="site-footer">
-      <p>Public page draft. GitHub publish is paused until the page is approved.</p>
-      <a href="#top">Back to top</a>
-    </footer>
-
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
     <script src="./main.js"></script>
   </body>
 </html>
