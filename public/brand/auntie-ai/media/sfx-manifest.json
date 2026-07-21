@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "tooling": "Local WAV stinger plus prompt/spec for richer music/SFX provider.",
+  "outputs": [
+    "public/brand/auntie-ai/media/brand-stinger.wav",
+    "public/brand/auntie-ai/media/sfx-manifest.json",
+    "docs/brand/auntie-ai/prompts/audio-sfx.prompt.md"
+  ]
+}

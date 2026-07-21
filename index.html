@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Auntie AI is a Codex skill that turns a website project into a complete target-brand system, asset plan, and design-office implementation workflow."
+    />
+    <title>Auntie AI</title>
+    <link rel="icon" href="/favicon.ico?v=auntie-ai-20260520-2" sizes="any" />
+    <link rel="icon" href="/favicon.svg?v=auntie-ai-20260520-2" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary">
+      <a class="brand-lockup" href="#top" aria-label="Auntie AI home">
+        <img src="./assets/auntie-mark.svg" alt="" width="36" height="36" />
+        <span>Auntie AI</span>
+      </a>
+      <nav aria-label="Page sections">
+        <a href="#office">Office</a>
+        <a href="#outputs">Outputs</a>
+        <a href="#command">Command</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-visual" aria-hidden="true">
+          <img src="./assets/studio-preview.svg" alt="" />
+        </div>
+        <div class="hero-copy">
+          <p class="launch-note">Local preview. Public launch held.</p>
+          <h1 id="hero-title">Auntie AI</h1>
+          <p>
+            A universal Codex brand-kit office that reads a website project,
+            finds the target brand, creates that brand's own asset system, and
+            helps implement the UI with critique passes before production.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#command">Try the command deck</a>
+            <a class="button secondary" href="#outputs">See the asset tree</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Core promise">
+        <div>
+          <span>target brand spine</span>
+          <span>asset manifest</span>
+          <span>favicon and icons</span>
+          <span>hero imagery</span>
+          <span>style bible</span>
+          <span>UI tokens</span>
+          <span>motion plan</span>
+          <span>QA receipts</span>
+        </div>
+      </section>
+
+      <section class="office-section" id="office" aria-labelledby="office-title">
+        <div class="section-heading">
+          <p>Studio model</p>
+          <h2 id="office-title">One request becomes a full design office.</h2>
+        </div>
+        <div class="office-grid">
+          <article class="role-card">
+            <span>01</span>
+            <h3>Strategy Director</h3>
+            <p>Finds audience, promise, category, trust level, voice, and what the site must avoid.</p>
+          </article>
+          <article class="role-card">
+            <span>02</span>
+            <h3>Brand Eye</h3>
+            <p>Checks taste, ownability, visual tension, logo direction, and whether the idea feels too generic.</p>
+          </article>
+          <article class="role-card">
+            <span>03</span>
+            <h3>Asset Director</h3>
+            <p>Plans illustration, image, icon, 2D, 3D, video, audio, and prompt packs from one visual world.</p>
+          </article>
+          <article class="role-card">
+            <span>04</span>
+            <h3>UI Systems</h3>
+            <p>Turns the brand into CSS variables, component rules, layout rhythm, and responsive behavior.</p>
+          </article>
+          <article class="role-card">
+            <span>05</span>
+            <h3>UX Editor</h3>
+            <p>Tests clarity, cognitive load, conversion, empty states, forms, accessibility, and privacy cues.</p>
+          </article>
+          <article class="role-card">
+            <span>06</span>
+            <h3>QA And Taste</h3>
+            <p>Runs a second visual pass after implementation so the final site does not slide back into template energy.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="output-section" id="outputs" aria-labelledby="outputs-title">
+        <div class="section-heading">
+          <p>What appears after a run</p>
+          <h2 id="outputs-title">A brand kit, a target asset tree, and implementation receipts.</h2>
+        </div>
+        <div class="output-layout">
+          <div class="file-tree" aria-label="Generated file tree">
+            <p>docs/brand/auntie-ai</p>
+            <ol>
+              <li>BRAND_SYSTEM.md</li>
+              <li>ILLUSTRATION_SYSTEM.md</li>
+              <li>IMPLEMENTATION_MAP.md</li>
+              <li>CONTRIBUTION_BOARD.md</li>
+              <li>INTEGRATION_PLAN.md</li>
+              <li>prompts/asset-suite.prompt.md</li>
+              <li>workers/strategy-director/notes.md</li>
+              <li>receipts/verification.md</li>
+            </ol>
+          </div>
+          <div class="asset-matrix" aria-label="Generated asset coverage">
+            <div><strong>Universal</strong><span>favicon.ico, favicon.svg, app icons, OG image, wordmark, logo mark</span></div>
+            <div><strong>Editorial</strong><span>hero visual, section art, social covers, empty states, illustration suite</span></div>
+            <div><strong>Media</strong><span>motion tokens, video storyboard, posters, audio cue manifest, reduced-motion notes</span></div>
+            <div><strong>Spatial</strong><span>3D scene spec, model placeholders, WebGL fit notes, optimization checklist</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="command-section" id="command" aria-labelledby="command-title">
+        <div class="section-heading">
+          <p>Command surface</p>
+          <h2 id="command-title">Snap your fingers. Auntie reads the brand.</h2>
+        </div>
+        <div class="command-workbench">
+          <div class="command-tabs" role="tablist" aria-label="Command examples">
+            <button class="active" type="button" data-command="audit">Audit</button>
+            <button type="button" data-command="implement">Implement</button>
+            <button type="button" data-command="cinematic">Cinematic</button>
+            <button type="button" data-command="office">Subagents</button>
+          </div>
+          <pre id="command-output" aria-live="polite"><code>auntie ai
+infer the target brand and create the brand kit first</code></pre>
+          <p id="command-note">
+            First pass reads title, manifest, package metadata, headings, README, routes, and assets before touching production UI.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Public page draft. GitHub publish is paused until the page is approved.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
