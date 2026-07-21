@@ -1,0 +1,843 @@
+{
+  "artifact_system": {
+    "schema_version": "1.0.0",
+    "run_id": "brand-auntie-ai-20260520-042816",
+    "generated_at": "2026-05-20T04:28:16",
+    "root": ".",
+    "output_dir": "docs/brand/auntie-ai",
+    "asset_namespace": "auntie-ai",
+    "mode": "write",
+    "created_files": [
+      "docs/brand/auntie-ai/manifest.json",
+      "docs/brand/auntie-ai/brand-kit.json",
+      "docs/brand/auntie-ai/README.md",
+      "docs/brand/auntie-ai/BRAND_SYSTEM.md",
+      "docs/brand/auntie-ai/ILLUSTRATION_SYSTEM.md",
+      "docs/brand/auntie-ai/MEDIA_SYSTEM.md",
+      "docs/brand/auntie-ai/TEAM_BRIEF.md",
+      "docs/brand/auntie-ai/CONTRIBUTION_BOARD.md",
+      "docs/brand/auntie-ai/INTEGRATION_PLAN.md",
+      "docs/brand/auntie-ai/IMPLEMENTATION_MAP.md",
+      "docs/brand/auntie-ai/STUDIO_LOOP.md",
+      "docs/brand/auntie-ai/briefs/000-intake-brief.md",
+      "docs/brand/auntie-ai/briefs/creative-brief.md",
+      "docs/brand/auntie-ai/briefs/implementation-brief.md",
+      "docs/brand/auntie-ai/briefs/qa-brief.md",
+      "docs/brand/auntie-ai/logs/CRITIQUE_LOG.md",
+      "docs/brand/auntie-ai/logs/DECISION_LOG.md",
+      "docs/brand/auntie-ai/logs/CHANGELOG.md",
+      "docs/brand/auntie-ai/logs/RISK_REGISTER.md",
+      "docs/brand/auntie-ai/logs/ASSUMPTIONS.md",
+      "docs/brand/auntie-ai/prompts/ASSET_PROMPTS.md",
+      "docs/brand/auntie-ai/prompts/brand-board.prompt.md",
+      "docs/brand/auntie-ai/prompts/section.prompt.md",
+      "docs/brand/auntie-ai/prompts/hero.prompt.md",
+      "docs/brand/auntie-ai/prompts/icon-set.prompt.md",
+      "docs/brand/auntie-ai/prompts/texture-pattern.prompt.md",
+      "docs/brand/auntie-ai/prompts/two-d-assets.prompt.md",
+      "docs/brand/auntie-ai/prompts/three-d-assets.prompt.md",
+      "docs/brand/auntie-ai/prompts/motion-video.prompt.md",
+      "docs/brand/auntie-ai/prompts/illustration-suite.prompt.md",
+      "docs/brand/auntie-ai/prompts/video-concept.prompt.md",
+      "docs/brand/auntie-ai/prompts/audio-sfx.prompt.md",
+      "docs/brand/auntie-ai/prompts/two-d-animation.prompt.md",
+      "docs/brand/auntie-ai/tickets/implementation-tickets.md",
+      "docs/brand/auntie-ai/receipts/INSPECTION_RECEIPT.md",
+      "docs/brand/auntie-ai/receipts/GENERATION_RECEIPT.md",
+      "docs/brand/auntie-ai/receipts/IMPLEMENTATION_RECEIPT.md",
+      "docs/brand/auntie-ai/receipts/QA_RECEIPT.md",
+      "docs/brand/auntie-ai/receipts/screenshots/README.md",
+      "docs/brand/auntie-ai/receipts/commands/README.md",
+      "docs/brand/auntie-ai/assets/README.md",
+      "docs/brand/auntie-ai/assets/source/.gitkeep",
+      "docs/brand/auntie-ai/assets/generated/.gitkeep",
+      "docs/brand/auntie-ai/assets/exports/.gitkeep",
+      "docs/brand/auntie-ai/workers/creative-director/brief.md",
+      "docs/brand/auntie-ai/workers/creative-director/notes.md",
+      "docs/brand/auntie-ai/workers/creative-director/handoff.md",
+      "docs/brand/auntie-ai/workers/brand-strategist/brief.md",
+      "docs/brand/auntie-ai/workers/brand-strategist/notes.md",
+      "docs/brand/auntie-ai/workers/brand-strategist/handoff.md",
+      "docs/brand/auntie-ai/workers/asset-director/brief.md",
+      "docs/brand/auntie-ai/workers/asset-director/notes.md",
+      "docs/brand/auntie-ai/workers/asset-director/handoff.md",
+      "docs/brand/auntie-ai/workers/ui-systems-designer/brief.md",
+      "docs/brand/auntie-ai/workers/ui-systems-designer/notes.md",
+      "docs/brand/auntie-ai/workers/ui-systems-designer/handoff.md",
+      "docs/brand/auntie-ai/workers/ux-editor/brief.md",
+      "docs/brand/auntie-ai/workers/ux-editor/notes.md",
+      "docs/brand/auntie-ai/workers/ux-editor/handoff.md",
+      "docs/brand/auntie-ai/workers/motion-media-director/brief.md",
+      "docs/brand/auntie-ai/workers/motion-media-director/notes.md",
+      "docs/brand/auntie-ai/workers/motion-media-director/handoff.md",
+      "docs/brand/auntie-ai/workers/implementation-engineer/brief.md",
+      "docs/brand/auntie-ai/workers/implementation-engineer/notes.md",
+      "docs/brand/auntie-ai/workers/implementation-engineer/handoff.md",
+      "docs/brand/auntie-ai/workers/qa-taste-reviewer/brief.md",
+      "docs/brand/auntie-ai/workers/qa-taste-reviewer/notes.md",
+      "docs/brand/auntie-ai/workers/qa-taste-reviewer/handoff.md"
+    ],
+    "backups": []
+  },
+  "generated_at": "2026-05-20T04:28:16",
+  "root": ".",
+  "tool": {
+    "name": "Auntie AI",
+    "role": "universal brand-kit and asset-production office",
+    "rule": "Auntie AI is the maker, not the target brand. Generated visuals must belong to the target brand."
+  },
+  "asset_namespace": "auntie-ai",
+  "brand": {
+    "name": "Auntie AI",
+    "category": "brand-kit tool",
+    "audience": "builders, designers, and Codex users",
+    "vibe": "premium conversion showroom, symbolic generated assets",
+    "promise": "Auntie AI turns each website into its own complete brand system and asset kit without making every project look the same.",
+    "core_metaphor": "orbiting nodes shaped by var, rem, rgba, color, background",
+    "visual_tension": "editorial authority plus operational clarity",
+    "avoid": [
+      "generic AI purple glow",
+      "stock-template hero layouts",
+      "fake luxury without product meaning",
+      "default-white or default-male representation assumptions",
+      "trademark imitation",
+      "unreadable microtext in generated images"
+    ]
+  },
+  "context": {
+    "sampled_files": [
+      "index.html",
+      "main.js",
+      "styles.css"
+    ],
+    "headings": [
+      "Auntie AI",
+      "One request becomes a full design office.",
+      "Strategy Director",
+      "Brand Eye",
+      "Asset Director",
+      "UI Systems",
+      "UX Editor",
+      "QA And Taste",
+      "A brand kit, a target asset tree, and implementation receipts.",
+      "Snap your fingers. Auntie reads the brand."
+    ],
+    "top_terms": [
+      "var",
+      "rem",
+      "rgba",
+      "color",
+      "background",
+      "clamp",
+      "display",
+      "brand",
+      "font-size",
+      "auntie",
+      "max-width",
+      "padding",
+      "article",
+      "command",
+      "gap",
+      "min-height",
+      "solid",
+      "transform",
+      "transparent",
+      "asset",
+      "border-radius",
+      "center",
+      "width",
+      "align-items",
+      "hero",
+      "office",
+      "role-card",
+      "strong",
+      "aria-label",
+      "asset-matrix",
+      "font-family",
+      "implementation"
+    ],
+    "route_names": [
+      "auntie-mark.svg",
+      "index.html",
+      "main.js",
+      "studio-preview.svg",
+      "styles.css"
+    ],
+    "inferred_intents": [
+      "commerce",
+      "editorial/docs",
+      "portfolio/studio"
+    ],
+    "audience_signals": [
+      "reader/learner",
+      "client/commissioner"
+    ],
+    "media_needs": [],
+    "asset_inventory": {
+      "image": 2,
+      "video": 0,
+      "model_3d": 0,
+      "audio": 0
+    }
+  },
+  "design_dna": {
+    "archetype": "premium conversion showroom",
+    "layout_grammar": "poster-like stacked sections",
+    "media_language": "symbolic generated assets",
+    "motion_language": "tactile hover",
+    "texture": "fine-line cartography",
+    "mark_logic": "orbiting nodes",
+    "ui_density": "medium"
+  },
+  "style_selection": {
+    "mode": "auto",
+    "requested": "auto",
+    "style_mode": "luxury-still-life",
+    "style_label": "Luxury still life",
+    "rationale": "Auto-selected `luxury-still-life` from site intent (commerce, editorial/docs, portfolio/studio), audience signals (reader/learner, client/commissioner), media needs (none), and content terms (var, rem, rgba, color, background, clamp, display, brand, font-size, auntie).",
+    "evidence": {
+      "inferred_intents": [
+        "commerce",
+        "editorial/docs",
+        "portfolio/studio"
+      ],
+      "audience_signals": [
+        "reader/learner",
+        "client/commissioner"
+      ],
+      "media_needs": [],
+      "top_terms": [
+        "var",
+        "rem",
+        "rgba",
+        "color",
+        "background",
+        "clamp",
+        "display",
+        "brand",
+        "font-size",
+        "auntie"
+      ]
+    }
+  },
+  "illustration_plan": {
+    "premise": "An original premium conversion showroom illustration system for a commerce site.",
+    "style_selection": {
+      "mode": "auto",
+      "requested": "auto",
+      "style_mode": "luxury-still-life",
+      "style_label": "Luxury still life",
+      "rationale": "Auto-selected `luxury-still-life` from site intent (commerce, editorial/docs, portfolio/studio), audience signals (reader/learner, client/commissioner), media needs (none), and content terms (var, rem, rgba, color, background, clamp, display, brand, font-size, auntie).",
+      "evidence": {
+        "inferred_intents": [
+          "commerce",
+          "editorial/docs",
+          "portfolio/studio"
+        ],
+        "audience_signals": [
+          "reader/learner",
+          "client/commissioner"
+        ],
+        "media_needs": [],
+        "top_terms": [
+          "var",
+          "rem",
+          "rgba",
+          "color",
+          "background",
+          "clamp",
+          "display",
+          "brand",
+          "font-size",
+          "auntie"
+        ]
+      }
+    },
+    "style_mode": "luxury-still-life",
+    "style_label": "Luxury still life",
+    "style_prompt": "luxury still-life composition, restrained material detail, premium object photography feel, elegant negative space",
+    "local_renderer": "still-life",
+    "subject_matter": [
+      "var",
+      "rem",
+      "rgba",
+      "color",
+      "background",
+      "clamp",
+      "display",
+      "brand"
+    ],
+    "composition_grammar": "poster-like stacked sections",
+    "shape_language": "orbiting nodes translated into layered geometric scenes",
+    "line_language": "confident thin-to-medium lines with selective filled masses",
+    "texture_treatment": "fine-line cartography",
+    "palette_rules": "Use brand base, surface, accent, accent-alt, muted, and one tonal tint only.",
+    "people_rules": "Include people only when the site context supports it; represent them with dignity and specificity, never as decorative diversity filler.",
+    "accessibility_constraints": "No important text baked into raster images; maintain contrast and provide alt text.",
+    "do_not_use": [
+      "generic SaaS blob people",
+      "random floating shapes without metaphor",
+      "copied famous artist styles",
+      "trademarked characters or brand marks",
+      "unreadable AI-generated text",
+      "one-off illustration styles that drift between sections"
+    ],
+    "shots": [
+      {
+        "id": "hero-illustration",
+        "output": "public/brand/auntie-ai/illustrations/hero-illustration.svg",
+        "job": "First-viewport brand world and visual hook.",
+        "composition": "large editorial image with one unmistakable subject, asymmetric negative space, and brand mark logic embedded in the scene"
+      },
+      {
+        "id": "spot-illustration-01",
+        "output": "public/brand/auntie-ai/illustrations/spot-illustration-01.svg",
+        "job": "Feature or proof-point illustration.",
+        "composition": "compact spot image with strong silhouette and one product/context detail"
+      },
+      {
+        "id": "process-illustration",
+        "output": "public/brand/auntie-ai/illustrations/process-illustration.svg",
+        "job": "Explains process, system, or transformation.",
+        "composition": "beautiful system/process image with layered path, nodes, and before/after tension"
+      },
+      {
+        "id": "empty-state-illustration",
+        "output": "public/brand/auntie-ai/illustrations/empty-state-illustration.svg",
+        "job": "Empty, loading, or error state with brand warmth.",
+        "composition": "small quiet scene that reassures without becoming cute filler"
+      },
+      {
+        "id": "social-illustration",
+        "output": "public/brand/auntie-ai/illustrations/social-illustration.svg",
+        "job": "Editorial/social visual for previews and launch content.",
+        "composition": "poster-like editorial crop with high contrast and social preview readability"
+      }
+    ],
+    "editorial_quality_rules": [
+      "one strong visual idea per image",
+      "foreground/midground/background depth",
+      "intentional crop, not centered default composition",
+      "brand palette plus one controlled tonal tint",
+      "no unreadable text baked into the image",
+      "subject matter must come from site context terms",
+      "each image must feel related but not cloned"
+    ]
+  },
+  "media_plan": {
+    "depth": "standard",
+    "animation": {
+      "level": "section reveals, hover physics, media poster states, and reduced-motion fallbacks",
+      "css_classes": [
+        "auntie-kit-reveal",
+        "auntie-kit-float",
+        "auntie-kit-media-stage"
+      ],
+      "reduced_motion": "All generated motion must have a static equivalent."
+    },
+    "video": {
+      "enabled": true,
+      "tooling": "HyperFrames or Remotion when available; otherwise storyboard and poster assets.",
+      "outputs": [
+        "public/brand/auntie-ai/media/video-poster.svg",
+        "public/brand/auntie-ai/media/video-storyboard.svg",
+        "docs/brand/auntie-ai/prompts/video-concept.prompt.md"
+      ]
+    },
+    "three_d": {
+      "enabled": false,
+      "tooling": "Three.js/React Three Fiber or GLB pipeline when project supports it.",
+      "outputs": [
+        "public/brand/auntie-ai/media/3d-scene-spec.json",
+        "public/brand/auntie-ai/media/3d-poster.svg",
+        "src/components/auntie-kit/BrandMediaStage.tsx"
+      ]
+    },
+    "two_d": {
+      "enabled": false,
+      "tooling": "SVG spritesheet/style guide locally; sprite pipeline for runtime sheets when needed.",
+      "outputs": [
+        "public/brand/auntie-ai/media/sprite-style-guide.svg",
+        "public/brand/auntie-ai/media/spritesheet-contact.svg",
+        "docs/brand/auntie-ai/prompts/two-d-animation.prompt.md"
+      ]
+    },
+    "audio": {
+      "enabled": false,
+      "tooling": "Local WAV stinger plus prompt/spec for richer music/SFX provider.",
+      "outputs": [
+        "public/brand/auntie-ai/media/brand-stinger.wav",
+        "public/brand/auntie-ai/media/sfx-manifest.json",
+        "docs/brand/auntie-ai/prompts/audio-sfx.prompt.md"
+      ]
+    },
+    "style_carryover": {
+      "style_mode": "luxury-still-life",
+      "style_prompt": "luxury still-life composition, restrained material detail, premium object photography feel, elegant negative space",
+      "motion_language": "tactile hover"
+    }
+  },
+  "stack": {
+    "frameworks": [
+      "unknown"
+    ],
+    "styling": [
+      "CSS"
+    ],
+    "motion_and_media": [],
+    "package_manager": "unknown",
+    "package_name": null
+  },
+  "tokens": {
+    "palette": {
+      "name": "Civic Vermilion",
+      "base": "#151210",
+      "surface": "#F7F2EA",
+      "surface_alt": "#E3D3C0",
+      "ink": "#201915",
+      "muted": "#75695E",
+      "accent": "#B43B2A",
+      "accent_alt": "#245C73"
+    },
+    "typography": {
+      "display": "Archivo",
+      "body": "Source Sans 3",
+      "mono": "Roboto Mono",
+      "logic": "public-institution strength with highly legible UI rhythm"
+    },
+    "css_variables": {
+      "--brand-base": "#151210",
+      "--brand-surface": "#F7F2EA",
+      "--brand-surface-alt": "#E3D3C0",
+      "--brand-ink": "#201915",
+      "--brand-muted": "#75695E",
+      "--brand-accent": "#B43B2A",
+      "--brand-accent-alt": "#245C73",
+      "--radius-brand-sm": "8px",
+      "--radius-brand-md": "14px",
+      "--radius-brand-lg": "24px",
+      "--motion-brand-ease": "cubic-bezier(0.32, 0.72, 0, 1)"
+    },
+    "spacing": {
+      "section_y": "clamp(4rem, 8vw, 9rem)",
+      "page_x": "clamp(1rem, 4vw, 4rem)",
+      "grid_gap": "clamp(1rem, 2.5vw, 2rem)"
+    }
+  },
+  "art_direction": {
+    "image_treatment": "warm documentary/editorial crops, clear subjects, subtle material texture, controlled contrast",
+    "illustration": "reduced line systems, annotated diagrams, modular marks, no decorative filler",
+    "iconography": "thin-line geometric icons with consistent stroke and optical balance",
+    "motion": "measured reveal, tactile press states, restrained parallax, reduced-motion fallback",
+    "two_d": "transparent-background props, clean silhouettes, contact sheets for curation when runtime use is needed",
+    "three_d": "low-complexity GLB hero objects or product metaphors with readable silhouettes and mobile texture budgets",
+    "video": "short brand loops, title cards, captions, and website-to-video capture for launch or pitch use"
+  },
+  "studio_loop": {
+    "mode": "subagent office mode when the user explicitly asks for subagents/workers; otherwise serial skill-lens critique",
+    "roles": [
+      {
+        "id": "creative-director",
+        "role": "Executive Creative Director",
+        "skill_lenses": [
+          "brandkit",
+          "high-end-visual-design",
+          "gpt-taste"
+        ],
+        "owns": "quality bar, visual distinctiveness, taste pass A, and final direction",
+        "write_scope": "docs/brand/auntie-ai/workers/creative-director/",
+        "contribution_file": "docs/brand/auntie-ai/workers/creative-director/notes.md",
+        "handoff_file": "docs/brand/auntie-ai/workers/creative-director/handoff.md",
+        "status": "pending"
+      },
+      {
+        "id": "brand-strategist",
+        "role": "Brand Strategist",
+        "skill_lenses": [
+          "brandkit",
+          "identity-aware review skills",
+          "provenance/memory-safety review"
+        ],
+        "owns": "positioning, audience, promise, metaphor, voice, avoid list, and provenance",
+        "write_scope": "docs/brand/auntie-ai/workers/brand-strategist/",
+        "contribution_file": "docs/brand/auntie-ai/workers/brand-strategist/notes.md",
+        "handoff_file": "docs/brand/auntie-ai/workers/brand-strategist/handoff.md",
+        "status": "pending"
+      },
+      {
+        "id": "asset-director",
+        "role": "Illustrator And Asset Director",
+        "skill_lenses": [
+          "imagegen",
+          "imagegen-frontend-web",
+          "ai-game-art-pipeline",
+          "sprite-pipeline",
+          "web-3d-asset-pipeline"
+        ],
+        "owns": "image world, logo direction, icon set, 2D, 3D, video, and prompt quality",
+        "write_scope": "docs/brand/auntie-ai/workers/asset-director/",
+        "contribution_file": "docs/brand/auntie-ai/workers/asset-director/notes.md",
+        "handoff_file": "docs/brand/auntie-ai/workers/asset-director/handoff.md",
+        "status": "pending"
+      },
+      {
+        "id": "ui-systems-designer",
+        "role": "UI Systems Designer",
+        "skill_lenses": [
+          "design-taste-frontend",
+          "ui-ux-pro-max",
+          "redesign-existing-projects"
+        ],
+        "owns": "tokens, components, responsive layout, theme architecture, and interaction states",
+        "write_scope": "docs/brand/auntie-ai/workers/ui-systems-designer/",
+        "contribution_file": "docs/brand/auntie-ai/workers/ui-systems-designer/notes.md",
+        "handoff_file": "docs/brand/auntie-ai/workers/ui-systems-designer/handoff.md",
+        "status": "pending"
+      },
+      {
+        "id": "ux-editor",
+        "role": "UX Editor",
+        "skill_lenses": [
+          "ui-ux-pro-max",
+          "identity-aware review skills",
+          "accessibility review"
+        ],
+        "owns": "flow, copy hierarchy, forms, privacy, accessibility, conversion, and cognitive load",
+        "write_scope": "docs/brand/auntie-ai/workers/ux-editor/",
+        "contribution_file": "docs/brand/auntie-ai/workers/ux-editor/notes.md",
+        "handoff_file": "docs/brand/auntie-ai/workers/ux-editor/handoff.md",
+        "status": "pending"
+      },
+      {
+        "id": "motion-media-director",
+        "role": "Motion And Media Director",
+        "skill_lenses": [
+          "HyperFrames",
+          "Remotion",
+          "GSAP",
+          "Three.js"
+        ],
+        "owns": "motion intent, reduced-motion behavior, video, 3D, and media feasibility",
+        "write_scope": "docs/brand/auntie-ai/workers/motion-media-director/",
+        "contribution_file": "docs/brand/auntie-ai/workers/motion-media-director/notes.md",
+        "handoff_file": "docs/brand/auntie-ai/workers/motion-media-director/handoff.md",
+        "status": "pending"
+      },
+      {
+        "id": "implementation-engineer",
+        "role": "Implementation Engineer",
+        "skill_lenses": [
+          "frontend stack skills",
+          "shadcn",
+          "deployment plugins when needed"
+        ],
+        "owns": "safe patches, disjoint implementation scopes, theme integration, and build verification",
+        "write_scope": "assigned project files only after integration approval",
+        "contribution_file": "docs/brand/auntie-ai/workers/implementation-engineer/notes.md",
+        "handoff_file": "docs/brand/auntie-ai/workers/implementation-engineer/handoff.md",
+        "status": "pending"
+      },
+      {
+        "id": "qa-taste-reviewer",
+        "role": "QA And Taste Reviewer",
+        "skill_lenses": [
+          "design-taste-frontend",
+          "image-to-code",
+          "Browser",
+          "Playwright"
+        ],
+        "owns": "taste pass B, screenshots, asset checks, responsive defects, and regression risk",
+        "write_scope": "docs/brand/auntie-ai/workers/qa-taste-reviewer/ and QA receipts",
+        "contribution_file": "docs/brand/auntie-ai/workers/qa-taste-reviewer/notes.md",
+        "handoff_file": "docs/brand/auntie-ai/workers/qa-taste-reviewer/handoff.md",
+        "status": "pending"
+      }
+    ],
+    "passes": [
+      "Pass 0: Intake and evidence",
+      "Pass 1: Direction pitch with 2 to 3 options and scoring",
+      "Pass 2: Brand system draft",
+      "Pass 3: Cross-skill critique",
+      "Pass 4: Taste pass A",
+      "Pass 5: UI and UX pass",
+      "Pass 6: Revision",
+      "Pass 7: Taste pass B",
+      "Pass 8: Production QA"
+    ],
+    "contribution_packet_fields": [
+      "Role",
+      "Skill lenses",
+      "Verdict",
+      "Top 3 contributions",
+      "Implementation implications",
+      "Risks",
+      "Questions",
+      "Files or artifacts affected",
+      "Pass/fail checks"
+    ]
+  },
+  "implementation": {
+    "target_files": [
+      "styles.css",
+      "index.html",
+      "assets/auntie-mark.svg",
+      "assets/studio-preview.svg"
+    ],
+    "asset_dirs": [
+      "assets"
+    ],
+    "asset_plan": [
+      {
+        "id": "favicon-ico",
+        "name": "favicon.ico",
+        "type": "favicon",
+        "required": true,
+        "output": "public/favicon.ico",
+        "reason": "browser tab and legacy favicon support"
+      },
+      {
+        "id": "favicon-svg",
+        "name": "favicon.svg",
+        "type": "favicon",
+        "required": true,
+        "output": "public/favicon.svg",
+        "reason": "modern scalable browser icon"
+      },
+      {
+        "id": "apple-touch-icon",
+        "name": "apple-touch-icon.png",
+        "type": "app-icon",
+        "required": true,
+        "output": "public/apple-touch-icon.png",
+        "reason": "iOS home screen icon"
+      },
+      {
+        "id": "web-app-icon-192",
+        "name": "icon-192.png",
+        "type": "app-icon",
+        "required": true,
+        "output": "public/brand/auntie-ai/icon-192.png",
+        "reason": "PWA/web manifest icon"
+      },
+      {
+        "id": "web-app-icon-512",
+        "name": "icon-512.png",
+        "type": "app-icon",
+        "required": true,
+        "output": "public/brand/auntie-ai/icon-512.png",
+        "reason": "PWA/web manifest icon"
+      },
+      {
+        "id": "logo-mark",
+        "name": "logo-mark.svg",
+        "type": "logo",
+        "required": true,
+        "output": "public/brand/auntie-ai/logo-mark.svg",
+        "reason": "site mark and reusable UI identity"
+      },
+      {
+        "id": "wordmark",
+        "name": "wordmark.svg",
+        "type": "logo",
+        "required": true,
+        "output": "public/brand/auntie-ai/wordmark.svg",
+        "reason": "header/footer brand lockup"
+      },
+      {
+        "id": "og-image",
+        "name": "og-image.png",
+        "type": "social",
+        "required": true,
+        "output": "public/brand/auntie-ai/og-image.png",
+        "reason": "Open Graph/social preview"
+      },
+      {
+        "id": "social-card-svg",
+        "name": "social-card.svg",
+        "type": "social",
+        "required": false,
+        "output": "public/brand/auntie-ai/social-card.svg",
+        "reason": "editable social-card source"
+      },
+      {
+        "id": "hero-visual",
+        "name": "hero-visual.svg",
+        "type": "hero",
+        "required": true,
+        "output": "public/brand/auntie-ai/hero-visual.svg",
+        "reason": "first viewport brand signal"
+      },
+      {
+        "id": "pattern",
+        "name": "pattern.svg",
+        "type": "texture",
+        "required": true,
+        "output": "public/brand/auntie-ai/pattern.svg",
+        "reason": "section and panel texture"
+      },
+      {
+        "id": "empty-state",
+        "name": "empty-state.svg",
+        "type": "ui-illustration",
+        "required": false,
+        "output": "public/brand/auntie-ai/empty-state.svg",
+        "reason": "consistent UI empty/error state illustration"
+      },
+      {
+        "id": "product-placeholder",
+        "name": "product-placeholder.svg",
+        "type": "commerce",
+        "required": false,
+        "output": "public/brand/auntie-ai/product-placeholder.svg",
+        "reason": "product-card fallback imagery"
+      },
+      {
+        "id": "checkout-trust-badge",
+        "name": "checkout-trust-badge.svg",
+        "type": "commerce",
+        "required": false,
+        "output": "public/brand/auntie-ai/checkout-trust-badge.svg",
+        "reason": "checkout/trust visual language"
+      },
+      {
+        "id": "article-cover",
+        "name": "article-cover.svg",
+        "type": "editorial",
+        "required": false,
+        "output": "public/brand/auntie-ai/article-cover.svg",
+        "reason": "blog/docs cover placeholder"
+      }
+    ],
+    "recommended_output_dir": "docs/brand/auntie-ai",
+    "verification": [
+      "run format/lint/build/test commands available in package.json",
+      "open the app in browser and capture desktop/mobile screenshots",
+      "check contrast, focus states, responsive layout, and asset loading",
+      "confirm generated media has alt text or accessible fallback"
+    ]
+  },
+  "implementation_tickets": [
+    {
+      "id": "ticket-001-theme-tokens",
+      "title": "Install brand tokens and global theme",
+      "owner": "implementation-engineer",
+      "status": "todo",
+      "target_files": [
+        "styles.css",
+        "index.html",
+        "assets/auntie-mark.svg",
+        "assets/studio-preview.svg"
+      ],
+      "dependencies": [
+        "approved BRAND_SYSTEM.md"
+      ],
+      "acceptance_criteria": [
+        "centralized tokens exist",
+        "old theme is recoverable",
+        "contrast is checked"
+      ],
+      "rollback_notes": "Restore backed-up theme files or revert the scoped patch.",
+      "qa_required": true
+    },
+    {
+      "id": "ticket-002-shared-components",
+      "title": "Apply brand language to shared navigation, buttons, cards, forms, and footer",
+      "owner": "implementation-engineer",
+      "status": "todo",
+      "target_files": [],
+      "dependencies": [
+        "ticket-001-theme-tokens"
+      ],
+      "acceptance_criteria": [
+        "shared components use tokens",
+        "focus states exist",
+        "mobile states are stable"
+      ],
+      "rollback_notes": "Revert component-only patch.",
+      "qa_required": true
+    },
+    {
+      "id": "ticket-003-assets",
+      "title": "Generate or place approved brand assets",
+      "owner": "asset-director",
+      "status": "todo",
+      "target_files": [
+        "assets"
+      ],
+      "dependencies": [
+        "approved ASSET_PROMPTS.md"
+      ],
+      "acceptance_criteria": [
+        "assets have usage notes",
+        "alt text or fallback exists",
+        "source and export paths are tracked"
+      ],
+      "rollback_notes": "Keep old assets until cleanup is approved.",
+      "qa_required": true
+    }
+  ],
+  "qa_receipts": [
+    {
+      "id": "qa-001-build",
+      "type": "build",
+      "command": "",
+      "result": "not_run",
+      "evidence_files": [],
+      "notes": "Run after implementation.",
+      "checked_at": ""
+    },
+    {
+      "id": "qa-002-browser",
+      "type": "browser",
+      "command": "",
+      "result": "not_run",
+      "evidence_files": [],
+      "notes": "Capture desktop and mobile screenshots after implementation.",
+      "checked_at": ""
+    }
+  ],
+  "implementation_applied": {
+    "mode": "safe-baseline",
+    "created": [
+      "public/favicon.ico",
+      "public/favicon.svg",
+      "public/apple-touch-icon.png",
+      "public/brand/auntie-ai/icon-192.png",
+      "public/brand/auntie-ai/icon-512.png",
+      "public/brand/auntie-ai/og-image.png",
+      "public/brand/auntie-ai/logo-mark.svg",
+      "public/brand/auntie-ai/wordmark.svg",
+      "public/brand/auntie-ai/pattern.svg",
+      "public/brand/auntie-ai/social-card.svg",
+      "public/brand/auntie-ai/hero-visual.svg",
+      "public/brand/auntie-ai/empty-state.svg",
+      "public/brand/auntie-ai/asset-manifest.json",
+      "public/brand/auntie-ai/README.md",
+      "public/brand/auntie-ai/product-placeholder.svg",
+      "public/brand/auntie-ai/checkout-trust-badge.svg",
+      "public/brand/auntie-ai/article-cover.svg",
+      "public/brand/auntie-ai/illustrations/hero-illustration.svg",
+      "public/brand/auntie-ai/illustrations/spot-illustration-01.svg",
+      "public/brand/auntie-ai/illustrations/process-illustration.svg",
+      "public/brand/auntie-ai/illustrations/empty-state-illustration.svg",
+      "public/brand/auntie-ai/illustrations/social-illustration.svg",
+      "public/brand/auntie-ai/media/video-storyboard.svg",
+      "public/brand/auntie-ai/media/video-poster.svg",
+      "public/brand/auntie-ai/media/3d-poster.svg",
+      "public/brand/auntie-ai/media/sprite-style-guide.svg",
+      "public/brand/auntie-ai/media/spritesheet-contact.svg",
+      "public/brand/auntie-ai/media/3d-scene-spec.json",
+      "public/brand/auntie-ai/media/sfx-manifest.json"
+    ],
+    "modified": [
+      "styles.css"
+    ],
+    "backups": [
+      "styles.css.2026-05-20T04-28-16.bak"
+    ],
+    "notes": [
+      "Inserted brand CSS block into `styles.css`.",
+      "React/Next was not detected; no TSX brand component was generated."
+    ]
+  }
+}

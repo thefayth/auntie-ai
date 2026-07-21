@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-labelledby="title">
+  <title id="title">Auntie AI mark</title>
+  <rect width="72" height="72" rx="16" fill="#161713"/>
+  <path d="M18 47.5 28.8 17h14.4L54 47.5h-9.6l-1.9-6.2H29.4l-1.9 6.2H18Zm13.8-14.1h8.4L36 20.2l-4.2 13.2Z" fill="#F7F4EE"/>
+  <path d="M18 55h36" stroke="#0F766E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M52 18c-7.2 1.4-12.4 5-15.6 10.8" stroke="#C9902F" stroke-width="4" stroke-linecap="round"/>
+</svg>

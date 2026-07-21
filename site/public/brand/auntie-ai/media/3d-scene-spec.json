@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "tooling": "Three.js/React Three Fiber or GLB pipeline when project supports it.",
+  "outputs": [
+    "public/brand/auntie-ai/media/3d-scene-spec.json",
+    "public/brand/auntie-ai/media/3d-poster.svg",
+    "src/components/auntie-kit/BrandMediaStage.tsx"
+  ]
+}

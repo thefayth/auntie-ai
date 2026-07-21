@@ -1,0 +1,12 @@
+node_modules/
+.vinext/
+.wrangler/
+.dev.vars
+dist/
+coverage/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+

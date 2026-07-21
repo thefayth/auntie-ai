@@ -1,0 +1,7 @@
+interface:
+  display_name: "Auntie AI"
+  short_description: "Universal brand-kit and website asset office"
+  brand_color: "#0F766E"
+  default_prompt: "Use $auntie-ai to inspect this website, identify the target brand, create a complete brand kit and asset system, and implement only the target brand's own UI direction."
+policy:
+  allow_implicit_invocation: true
